@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Светлая тема приложения -->
+
+    <style name="Theme.Yata" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Фон для экранов -->
+        <item name="android:colorBackground">@color/yt_bg</item>
+
+
+<!--        &lt;!&ndash; Главный цвет бренда (основные кнопки, тулбар, активные вкладки) &ndash;&gt;-->
+<!--        <item name="colorPrimary">@color/yp_blue</item>-->
+<!--        &lt;!&ndash; Цвет текста и иконок поверх colorPrimary &ndash;&gt;-->
+<!--        <item name="colorOnPrimary">@color/yp_white</item>-->
+
+<!--        &lt;!&ndash; Второстепенный цвет акцента (плавающие кнопки FAB, выделения) &ndash;&gt;-->
+<!--        <item name="colorSecondary">@color/yp_white</item>-->
+<!--        &lt;!&ndash; Цвет текста и иконок поверх colorSecondary &ndash;&gt;-->
+<!--        <item name="colorOnSecondary">@color/yp_black</item>-->
+
+<!--        &lt;!&ndash; Базовый цвет текста и иконок на фоне экрана и карточек &ndash;&gt;-->
+<!--        <item name="colorOnSurface">@color/yp_text_gray</item>-->
+<!--        &lt;!&ndash; Альтернативный фон для поверхностей (поля поиска, плашки) &ndash;&gt;-->
+<!--        <item name="colorSurfaceVariant">@color/yp_light_gray</item>-->
+<!--        &lt;!&ndash; Цвет текста и иконок поверх colorSurfaceVariant (например, hint в поиске) &ndash;&gt;-->
+<!--        <item name="colorOnSurfaceVariant">@color/yp_text_gray</item>-->
+
+<!--        &lt;!&ndash; Цвет бегунка (кружка) у переключателя Switch &ndash;&gt;-->
+<!--        <item name="thumbTint">@color/yp_text_gray</item>-->
+<!--        &lt;!&ndash; Цвет дорожки, по которой двигается бегунок Switch &ndash;&gt;-->
+<!--        <item name="trackTint">@color/yp_light_gray</item>-->
+<!--        &lt;!&ndash; Цвет активного состояния элементов (включенный Switch, CheckBox, RadioButton) &ndash;&gt;-->
+<!--        <item name="colorControlActivated">@color/yp_blue</item>-->
+
+    </style>
+</resources>
