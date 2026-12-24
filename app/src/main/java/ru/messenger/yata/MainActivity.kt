@@ -1,6 +1,8 @@
 package ru.messenger.yata
 
 import android.os.Bundle
+import android.widget.ImageButton
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -13,9 +15,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.card.MaterialCardView
+import com.google.android.material.floatingactionbutton.FloatingActionButton
 import ru.messenger.yata.ui.theme.YataTheme
 
-class MainActivity : ComponentActivity() {
+class MainActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -52,6 +56,24 @@ class MainActivity : ComponentActivity() {
         recyclerView.layoutManager = LinearLayoutManager(this)
         val chatAdapter = ChatAdapter(mockChats)
         recyclerView.adapter = chatAdapter
+
+        //Заглушки на кнопки
+
+        val newChatBtn = findViewById<FloatingActionButton>(R.id.fab_new_chat)
+        val chatsBtn = findViewById<MaterialCardView>(R.id.nav_chats_container)
+        val profileBtn = findViewById<ImageButton>(R.id.nav_profile)
+
+        newChatBtn.setOnClickListener {
+            Toast.makeText(this, "Создание нового чата", Toast.LENGTH_SHORT).show()
+        }
+
+        chatsBtn.setOnClickListener {
+            Toast.makeText(this, "Открыты чаты", Toast.LENGTH_SHORT).show()
+        }
+
+        profileBtn.setOnClickListener {
+            Toast.makeText(this, "Открыт профиль", Toast.LENGTH_SHORT).show()
+        }
 
     }
 }
