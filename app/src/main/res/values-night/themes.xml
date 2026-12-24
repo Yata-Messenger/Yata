@@ -1,2 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+
+    <!-- Светлая тема приложения -->
+    <style name="Theme.Yata" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Фон для экранов -->
+        <item name="android:colorBackground">@color/dark_bg</item>
+        <item name="colorSurface">@color/dark_bg</item>
+
+        <!-- Главный цвет бренда (верхняя панель YATA, основные кнопки) -->
+        <item name="colorPrimary">@color/main_elements</item>
+        <!-- Цвет текста и иконок поверх colorPrimary -->
+        <item name="colorOnPrimary">@color/dark_bg</item>
+
+        <!-- Второстепенный цвет акцента (плавающая кнопка FAB с плюсом) -->
+        <item name="colorSecondary">@color/fab</item>
+        <!-- Цвет иконок поверх colorSecondary -->
+        <item name="colorOnSecondary">@color/dark_text</item>
+
+        <!-- Базовый цвет текста и иконок на фоне экрана (имена, основной текст) -->
+        <item name="colorOnBackground">@color/dark_text</item>
+        <item name="colorOnSurface">@color/dark_text</item>
+
+        <!-- Альтернативный фон для поверхностей (поля поиска, инпуты, плашки) -->
+        <item name="colorSurfaceVariant">@color/dark_elements</item>
+        <!-- Цвет второстепенного текста и иконок (подсказки, подписи) -->
+        <item name="colorOnSurfaceVariant">@color/placeholder</item>
+
+        <!-- Цвет бегунка (кружка) у переключателя Switch в выключенном состоянии -->
+        <item name="thumbTint">@color/placeholder</item>
+        <!-- Цвет дорожки, по которой двигается бегунок Switch -->
+        <item name="trackTint">@color/bg_elements</item>
+        <!-- Цвет активного состояния элементов (включенный Switch в Настройках) -->
+        <item name="colorControlActivated">@color/main_elements</item>
+
+        <!-- Цвет статус-бара (верхней системной полоски) в тон шапке -->
+        <item name="android:statusBarColor">@color/main_elements</item>
+
+    </style>
+</resources>

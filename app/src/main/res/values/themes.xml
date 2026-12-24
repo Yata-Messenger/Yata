@@ -2,36 +2,40 @@
 <resources>
 
     <!-- Светлая тема приложения -->
-
     <style name="Theme.Yata" parent="Theme.MaterialComponents.DayNight.NoActionBar">
 
         <!-- Фон для экранов -->
-        <item name="android:colorBackground">@color/yt_bg</item>
+        <item name="android:colorBackground">@color/light_bg</item>
+        <item name="colorSurface">@color/light_bg</item>
 
+        <!-- Главный цвет бренда (верхняя панель YATA, основные кнопки) -->
+        <item name="colorPrimary">@color/main_elements</item>
+        <!-- Цвет текста и иконок поверх colorPrimary (белый текст YATA на зеленом фоне) -->
+        <item name="colorOnPrimary">@color/light_bg</item>
 
-<!--        &lt;!&ndash; Главный цвет бренда (основные кнопки, тулбар, активные вкладки) &ndash;&gt;-->
-<!--        <item name="colorPrimary">@color/yp_blue</item>-->
-<!--        &lt;!&ndash; Цвет текста и иконок поверх colorPrimary &ndash;&gt;-->
-<!--        <item name="colorOnPrimary">@color/yp_white</item>-->
+        <!-- Второстепенный цвет акцента (плавающая кнопка FAB с плюсом) -->
+        <item name="colorSecondary">@color/fab</item>
+        <!-- Цвет иконок поверх colorSecondary -->
+        <item name="colorOnSecondary">@color/light_text</item>
 
-<!--        &lt;!&ndash; Второстепенный цвет акцента (плавающие кнопки FAB, выделения) &ndash;&gt;-->
-<!--        <item name="colorSecondary">@color/yp_white</item>-->
-<!--        &lt;!&ndash; Цвет текста и иконок поверх colorSecondary &ndash;&gt;-->
-<!--        <item name="colorOnSecondary">@color/yp_black</item>-->
+        <!-- Базовый цвет текста и иконок на фоне экрана (имена, основной текст) -->
+        <item name="colorOnBackground">@color/light_text</item>
+        <item name="colorOnSurface">@color/light_text</item>
 
-<!--        &lt;!&ndash; Базовый цвет текста и иконок на фоне экрана и карточек &ndash;&gt;-->
-<!--        <item name="colorOnSurface">@color/yp_text_gray</item>-->
-<!--        &lt;!&ndash; Альтернативный фон для поверхностей (поля поиска, плашки) &ndash;&gt;-->
-<!--        <item name="colorSurfaceVariant">@color/yp_light_gray</item>-->
-<!--        &lt;!&ndash; Цвет текста и иконок поверх colorSurfaceVariant (например, hint в поиске) &ndash;&gt;-->
-<!--        <item name="colorOnSurfaceVariant">@color/yp_text_gray</item>-->
+        <!-- Альтернативный фон для поверхностей (поля поиска, инпуты, плашки) -->
+        <item name="colorSurfaceVariant">@color/bg_elements</item>
+        <!-- Цвет второстепенного текста и иконок (подсказки, подписи) -->
+        <item name="colorOnSurfaceVariant">@color/placeholder</item>
 
-<!--        &lt;!&ndash; Цвет бегунка (кружка) у переключателя Switch &ndash;&gt;-->
-<!--        <item name="thumbTint">@color/yp_text_gray</item>-->
-<!--        &lt;!&ndash; Цвет дорожки, по которой двигается бегунок Switch &ndash;&gt;-->
-<!--        <item name="trackTint">@color/yp_light_gray</item>-->
-<!--        &lt;!&ndash; Цвет активного состояния элементов (включенный Switch, CheckBox, RadioButton) &ndash;&gt;-->
-<!--        <item name="colorControlActivated">@color/yp_blue</item>-->
+        <!-- Цвет бегунка (кружка) у переключателя Switch в выключенном состоянии -->
+        <item name="thumbTint">@color/placeholder</item>
+        <!-- Цвет дорожки, по которой двигается бегунок Switch -->
+        <item name="trackTint">@color/bg_elements</item>
+        <!-- Цвет активного состояния элементов (включенный Switch в Настройках) -->
+        <item name="colorControlActivated">@color/main_elements</item>
+
+        <!-- Цвет статус-бара (верхней системной полоски) в тон шапке -->
+        <item name="android:statusBarColor">@color/main_elements</item>
 
     </style>
 </resources>
